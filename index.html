@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lista de Compras</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <body>
+
+  <!-- LOGO -->
+  <div class="logo">
+    <img src="./img/logo.png" alt="Logo Quicklist">
+    quicklist
+  </div>
+
+  <div class="page">
+
+  <a href="#" class="back-link">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="15 18 9 12 15 6"/>
+      </svg>Voltar</a>
+  <h1>Compras da semana</h1>
+  <p class="contador" id="contador"></p>
+  <!-- CARD -->
+    <div class="card">
+    <div class="input-row">
+      <input type="text" id="newItem" placeholder="Adicione um novo item" />
+      <button class="btn-add" onclick="addItem()">Adicionar item</button>
+    </div>
+
+    <div class="list" id="list"></div>
+    <div class="empty-state" id="emptyState" style="display:none;">Nenhum item na lista ainda.</div>
+  </div>
+
+  <!-- TOASTS -->
+  <div class="toast-container" id="toastContainer"></div>
+</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
